@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AMUBlitz//FR
+BEGIN:VEVENT
+UID:amublitz-2025@univ-amu.fr
+DTSTAMP:20251016T000000Z
+DTSTART:20251115T130000Z
+DTEND:20251115T181500Z
+SUMMARY:AMUBlitz — Tournoi d’échecs (blitz 5+3)
+LOCATION:Campus Saint-Charles, Marseille
+DESCRIPTION:Accueil 13:15 — Ronde 1 à 14:00 — 9 rondes (indicatif). Voir la page web pour les détails et le règlement.
+END:VEVENT
+END:VCALENDAR
